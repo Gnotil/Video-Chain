@@ -24,3 +24,12 @@ SSH：sa.gzsa.net:8822
 - service-admin 10001
 - service-video 10002
 - service-evidence 10003
+
+## 项目申明 Project Statement
+本项目的作者及单位：The auther and affiliation of this project
+
+项目名称 (Project Name):Video-Chain
+
+项目作者 (Author): Tong Li, Yongdong Wu, Binchen Zhang，Feiran Huang
+
+作者单位 (Affiliation):暨南大学网络空间安全学院(College of Cyber Security, Jinan University)
