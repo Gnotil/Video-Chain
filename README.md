@@ -30,6 +30,6 @@ SSH：sa.gzsa.net:8822
 
 项目名称 (Project Name):Video-Chain
 
-项目作者 (Author): Tong Li, Yongdong Wu, Binchen Zhang，Feiran Huang
+项目作者 (Author): Tong Li, Yongdong Wu, Binchen Zhang，Feiran Huang，ZhiRong Chen，Qunxiong Lin
 
-作者单位 (Affiliation):暨南大学网络空间安全学院(College of Cyber Security, Jinan University)
+作者单位 (Affiliation):参与人1、参与人2与参与人4属于暨南大学网络空间安全学院(College of Cyber Security, Jinan University)
