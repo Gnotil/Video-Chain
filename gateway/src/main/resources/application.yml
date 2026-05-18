@@ -1,0 +1,51 @@
+spring:
+  cloud:
+    gateway:
+      routes: # lb://xxx代表load balance，自动对请求该微服务负载均衡。
+        - id: service-auth
+          uri: lb://service-auth
+          predicates:
+            - Path=/service-auth/**
+        - id: service-admin
+          uri: lb://service-admin
+          predicates:
+            - Path=/service-admin/**
+        - id: service-video
+          uri: lb://service-video
+          predicates:
+            - Path=/service-video/**
+        - id: service-evidence
+          uri: lb://service-evidence
+          predicates:
+            - Path=/service-evidence/**
+      default-filters:
+        - StripPrefix=1 # 去掉前缀
+      globalcors:
+        corsConfigurations:
+          '[/**]':
+            allowCredentials: true
+            allowedHeaders: "*"
+            allowedMethods: "*"
+            allowedOriginPatterns: "*"
+            maxAge: 86400
+  datasource:
+    url: jdbc:mysql://81.71.46.41:3306/video-chain?useUnicode=true&characterEncoding=utf-8&useSSL=true&serverTimezone=GMT%2B8
+    username: smc
+    password: smc@JNU_2022!
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10     # 最大连接数（默认10）
+      max-lifetime: 60000       # 连接最长存活时间（默认30分钟）
+      connection-timeout: 30000 # 获取连接超时时间（默认30秒）
+  redis:
+    host: 81.71.46.41
+    password: JNU_smc2022
+    port: 6379
+    database: 0
+    timeout: 60000 # /etc/redis.conf tcp-keepalive 60
+    lettuce:
+      pool:
+        max-active: 8 # 最大连接数（默认8）
+        min-idle: 0   # 最小空闲连接数（默认0）
+        max-idle: 8   # 最大空闲连接数（默认8）
+        max-wait: -1  # 获取连接超时时间（默认不超时）

@@ -1,0 +1,22 @@
+spring:
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+ipfs:
+  host: 139.198.106.18
+  port: 5011
+  gateway: http://139.198.106.18:8090/ipfs
+
+fisco:
+  peers:
+    - 139.198.106.18:20200
+    - 139.198.104.92:20200
+    - 119.29.59.42:20200
+  group: 1
+  certPath: conf
+  privateKey: 80407410d609df74fd97be77ff1a10b8b80821a7fa3bd1eb773d5d8067f9cb8a
+
+contract:
+  evidenceAddress: "0xd528141358f48d95a9a9b3d2d152ec81a1b63cc2"
